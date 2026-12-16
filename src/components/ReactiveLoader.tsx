@@ -44,11 +44,14 @@ export default function ReactiveLoader({ onComplete }: ReactiveLoaderProps) {
 
     let rafId = 0;
     const tick = (now: number) => {
-      const elapsed = now - start;
-      const ratio = Math.min(1, elapsed / minDuration);
+      const elapsed = Math.max(0, now - start);
+      const ratio = Math.min(1, Math.max(0, elapsed / minDuration));
       // Ease out cubic curve that holds briefly at 94 until fonts settle
       const eased = 1 - Math.pow(1 - ratio, 3);
-      const target = fontsLoaded || elapsed > 1100 ? Math.round(eased * 100) : Math.min(94, Math.round(eased * 100));
+      const target = Math.max(
+        0,
+        fontsLoaded || elapsed > 1100 ? Math.round(eased * 100) : Math.min(94, Math.round(eased * 100))
+      );
 
       setProgress(target);
 

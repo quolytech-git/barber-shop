@@ -6,7 +6,7 @@ import { MagneticWrapper } from '../MotionPrimitives';
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full min-h-[calc(100vh-85px)] bg-black overflow-hidden pt-6 sm:pt-10 pb-16 sm:pb-24 flex flex-col justify-center">
+    <section className="relative w-full min-h-[calc(100vh-85px)] bg-black overflow-hidden pt-4 sm:pt-6 pb-12 sm:pb-16 flex flex-col justify-center">
       {/* Subtle radial warm gold ambient aura behind portrait */}
       <div
         className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[780px] h-[520px] rounded-full opacity-25 blur-[130px]"
@@ -19,9 +19,9 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 34, scale: 0.97 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-          className="relative z-0 text-center select-none pointer-events-none mb-[-34px] sm:mb-[-72px] lg:mb-[-118px]"
+          className="relative z-0 text-center select-none pointer-events-none mb-3 sm:mb-[-68px] lg:mb-[-104px]"
         >
-          <h1 className="font-display display-features text-[78px] sm:text-[150px] md:text-[196px] xl:text-[252px] leading-[0.88] tracking-[-0.06em] text-[#D9BC72] uppercase whitespace-nowrap">
+          <h1 className="font-display display-features text-[64px] sm:text-[144px] md:text-[188px] xl:text-[238px] leading-[0.88] tracking-[-0.06em] text-[#D9BC72] uppercase whitespace-nowrap">
             {SALON_INFO.brandName}
           </h1>
         </motion.div>

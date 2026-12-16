@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Bot, Calendar, CheckCircle2, Clock, Globe, MapPin, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { PRICING_TIERS, SALON_INFO, TEAM_MEMBERS } from '../../data/salonData';
+import { PRICING_TIERS, TEAM_MEMBERS } from '../../data/salonData';
 import { ScrollReveal, SectionHeader } from '../MotionPrimitives';
 
 const DAYS_OF_WEEK = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
@@ -56,13 +56,14 @@ export default function BookingSection() {
                 <div>
                   <div className="flex items-center gap-3">
                     <img
+                      key={activeBarber.id}
                       src={activeBarber.image}
                       alt={activeBarber.name}
-                      className="w-11 h-11 rounded-full object-cover grayscale border border-[#D9BC72]"
+                      className="w-11 h-11 rounded-full object-cover object-top grayscale border border-[#D9BC72]"
                     />
                     <div>
                       <p className="text-[12px] uppercase tracking-[0.18em] text-[#D9BC72] font-semibold">
-                        {SALON_INFO.displayBrand}
+                        {activeBarber.name} • Tirana
                       </p>
                       <h3 className="font-display text-[28px] leading-none text-white mt-0.5">
                         {activeTier.title}

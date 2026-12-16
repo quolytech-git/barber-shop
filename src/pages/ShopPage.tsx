@@ -74,7 +74,7 @@ export default function ShopPage() {
                 />
                 <div className="min-w-0">
                   <span
-                    className={`font-display text-[24px] leading-none block truncate ${
+                    className={`font-display text-[20px] xl:text-[22px] leading-[0.95] block ${
                       active ? 'text-[#D9BC72]' : 'text-[#111110]'
                     }`}
                   >

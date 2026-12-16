@@ -42,7 +42,7 @@ export default function TeamSection() {
                   <img
                     src={member.image}
                     alt={`${member.name} — ${member.role}`}
-                    className="w-full h-full object-cover grayscale contrast-125 brightness-90 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700"
+                    className="w-full h-full object-cover object-top grayscale contrast-125 brightness-90 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700"
                   />
 
                   {/* Subtle dark gradient fade at bottom into pure black */}
